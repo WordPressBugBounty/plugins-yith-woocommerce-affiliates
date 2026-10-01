@@ -164,6 +164,10 @@ if ( ! class_exists( 'YITH_WCAF_Orders' ) ) {
 					// retrieves current product id.
 					$product_id = $variation_id ? $variation_id : $product_id;
 
+					if ( ! $product_id ) {
+						continue;
+					}
+
 					// checks if product is should be processed.
 					if ( ! $this->should_create_product_commission( $product_id, $order_id, $token, $token_origin ) ) {
 						continue;
@@ -753,6 +757,6 @@ if ( ! class_exists( 'YITH_WCAF_Orders' ) ) {
  * @return \YITH_WCAF_Orders
  * @since 1.0.0
  */
-function YITH_WCAF_Orders() { // phpcs:ignore WordPress.NamingConventions.ValidFunctionName.FunctionNameInvalid
+function YITH_WCAF_Orders() { // phpcs:ignore Universal.Files.SeparateFunctionsFromOO, WordPress.NamingConventions.ValidFunctionName.FunctionNameInvalid
 	return YITH_WCAF_Orders::get_instance();
 }

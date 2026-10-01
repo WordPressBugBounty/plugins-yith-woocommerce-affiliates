@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-26T13:23:11+00:00\n"
+"POT-Creation-Date: 2026-10-01T11:34:11+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "poedit: 1\n"
@@ -1705,13 +1705,13 @@ msgid "Terms accepted?"
 msgstr ""
 
 #. translators: 1. Refunded amount. 2. Refund id.
-#: includes/class-yith-wcaf-orders.php:645
+#: includes/class-yith-wcaf-orders.php:649
 #, php-format
 msgid "Refunded %1$s due to refund #%2$s creation"
 msgstr ""
 
 #. translators: 1. Restored amount. 2. Refund id.
-#: includes/class-yith-wcaf-orders.php:695
+#: includes/class-yith-wcaf-orders.php:699
 #, php-format
 msgid "Restored %1$s due to refund #%2$s deletion"
 msgstr ""

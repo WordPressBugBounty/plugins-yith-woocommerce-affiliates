@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: YITH WooCommerce Affiliates\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/yith-woocommerce-"
 "affiliates\n"
-"POT-Creation-Date: 2026-04-01T10:59:17+00:00\n"
+"POT-Creation-Date: 2026-10-01T11:34:11+00:00\n"
 "PO-Revision-Date: 2021-02-18 13:13+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -2021,13 +2021,13 @@ msgid "Terms accepted?"
 msgstr "geaccepteerd"
 
 #. translators: 1. Refunded amount. 2. Refund id.
-#: includes/class-yith-wcaf-orders.php:645
+#: includes/class-yith-wcaf-orders.php:649
 #, fuzzy, php-format
 msgid "Refunded %1$s due to refund #%2$s creation"
 msgstr "Gerestitueerd %s wegens restitutie #%s creatie"
 
 #. translators: 1. Restored amount. 2. Refund id.
-#: includes/class-yith-wcaf-orders.php:695
+#: includes/class-yith-wcaf-orders.php:699
 #, fuzzy, php-format
 msgid "Restored %1$s due to refund #%2$s deletion"
 msgstr "Hersteld %s wegens restitutie #%s verwijdering"
