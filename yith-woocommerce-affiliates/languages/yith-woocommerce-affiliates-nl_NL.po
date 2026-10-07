@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: YITH WooCommerce Affiliates\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/yith-woocommerce-"
 "affiliates\n"
-"POT-Creation-Date: 2026-10-01T11:34:11+00:00\n"
+"POT-Creation-Date: 2026-10-07T12:16:48+00:00\n"
 "PO-Revision-Date: 2021-02-18 13:13+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -789,32 +789,32 @@ msgctxt "[ADMIN] Payments action messages"
 msgid "Payment %s could not be completed."
 msgstr "Commissies %s konden niet worden betaald"
 
-#: includes/admin/admin-panels/class-yith-wcaf-settings-admin-panel.php:154
+#: includes/admin/admin-panels/class-yith-wcaf-settings-admin-panel.php:157
 msgctxt "[ADMIN] Duration field"
 msgid "Seconds"
 msgstr ""
 
-#: includes/admin/admin-panels/class-yith-wcaf-settings-admin-panel.php:155
+#: includes/admin/admin-panels/class-yith-wcaf-settings-admin-panel.php:158
 msgctxt "[ADMIN] Duration field"
 msgid "Minutes"
 msgstr ""
 
-#: includes/admin/admin-panels/class-yith-wcaf-settings-admin-panel.php:156
+#: includes/admin/admin-panels/class-yith-wcaf-settings-admin-panel.php:159
 msgctxt "[ADMIN] Duration field"
 msgid "Hours"
 msgstr ""
 
-#: includes/admin/admin-panels/class-yith-wcaf-settings-admin-panel.php:157
+#: includes/admin/admin-panels/class-yith-wcaf-settings-admin-panel.php:160
 msgctxt "[ADMIN] Duration field"
 msgid "Days"
 msgstr ""
 
-#: includes/admin/admin-panels/class-yith-wcaf-settings-admin-panel.php:158
+#: includes/admin/admin-panels/class-yith-wcaf-settings-admin-panel.php:161
 msgctxt "[ADMIN] Duration field"
 msgid "Weeks"
 msgstr ""
 
-#: includes/admin/admin-panels/class-yith-wcaf-settings-admin-panel.php:159
+#: includes/admin/admin-panels/class-yith-wcaf-settings-admin-panel.php:162
 msgctxt "[ADMIN] Duration field"
 msgid "Months"
 msgstr ""

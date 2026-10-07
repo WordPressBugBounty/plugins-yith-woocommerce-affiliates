@@ -4,7 +4,7 @@ Contributors: yithemes
 Tags:  affiliate, affiliate marketing, affiliate plugin, affiliate tool, affiliates, woocommerce affiliates, woocommerce referral, lead, link, marketing, money, partner, referral, referral links, referrer, sales, woocommerce, wp e-commerce, affiliate campaign, affiliate marketing, affiliate plugin, affiliate program, affiliate software, affiliate tool, track affiliates, tracking, affiliates manager, yit, yith, yithemes, yit affiliates, yith affiliates, yithemes affiliates
 Requires at least: 6.9
 Tested up to: 7.1
-Stable tag: 3.31.0
+Stable tag: 3.31.1
 Requires PHP: 8.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -116,6 +116,11 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 20. [Frontend] Rejected Affiliate
 
 == Changelog ==
+
+= 3.31.1 - Released on 7 October 2026 =
+
+* Update: YITH plugin framework
+* Fix: prevent PHP object injection in inline fields
 
 = 3.31.0 - Released on 1 October 2026 =
 

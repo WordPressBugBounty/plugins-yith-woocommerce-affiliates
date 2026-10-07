@@ -25,7 +25,7 @@ if ( ! class_exists( 'YITH_WCAF' ) ) {
 		 * @const string
 		 * @since 2.0.0
 		 */
-		const VERSION = '3.31.0';
+		const VERSION = '3.31.1';
 
 		/**
 		 * Plugin version

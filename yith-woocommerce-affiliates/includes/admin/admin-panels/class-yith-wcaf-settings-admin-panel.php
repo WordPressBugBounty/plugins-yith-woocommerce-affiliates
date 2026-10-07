@@ -37,8 +37,7 @@ if ( ! class_exists( 'YITH_WCAF_Settings_Admin_Panel' ) ) {
 			add_action( 'admin_enqueue_scripts', array( $this, 'enqueue_assets' ) );
 
 			add_action( 'yith_wcaf_print_profile_fields_list_tab', array( $this, 'render_profile_fields_list_table' ) );
-			add_action('yith_wcaf_render_gateways_list_table', array( $this, 'render_gateways_list_table' ) );
-
+			add_action( 'yith_wcaf_render_gateways_list_table', array( $this, 'render_gateways_list_table' ) );
 
 			// call parent constructor.
 			parent::__construct();
@@ -52,9 +51,9 @@ if ( ! class_exists( 'YITH_WCAF_Settings_Admin_Panel' ) ) {
 			$list_table->prepare_items();
 			$list_table->views();
 			?>
-            <div id="yith_wcaf_gateways">
+			<div id="yith_wcaf_gateways">
 				<?php $list_table->display(); ?>
-            </div>
+			</div>
 			<?php
 		}
 
@@ -95,6 +94,10 @@ if ( ! class_exists( 'YITH_WCAF_Settings_Admin_Panel' ) ) {
 		 */
 		public function print_duration_field( $field ) {
 			$field['value'] = yith_wcaf_secs_to_duration( $field['value'] );
+
+			if ( isset( $field['value']['amount'] ) ) {
+				$field['value']['amount'] = absint( $field['value']['amount'] );
+			}
 
 			yith_plugin_fw_get_field(
 				array_merge(
